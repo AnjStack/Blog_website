@@ -1,0 +1,435 @@
+/* ========================================================
+   BlogSphere CMS - Modern Design System & CSS Variables
+   ======================================================== */
+
+:root {
+    --bs-font-sans-serif: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    
+    /* Primary Colors */
+    --primary-color: #2563EB;
+    --primary-hover: #1D4ED8;
+    --secondary-color: #0F172A;
+    --accent-color: #F59E0B;
+    --bg-color: #F8FAFC;
+    --card-bg: rgba(255, 255, 255, 0.88);
+    --text-main: #1E293B;
+    --text-muted: #64748B;
+    --border-color: rgba(226, 232, 240, 0.8);
+    --glass-border: rgba(255, 255, 255, 0.6);
+    --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+    --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.08), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* ========================================================
+   PREMIUM DARK MODE DESIGN SYSTEM (VERCEL / GITHUB DARK)
+   ======================================================== */
+
+/* 1. Root Dark Mode Variables */
+html[data-theme="dark"],
+html[data-bs-theme="dark"],
+body[data-theme="dark"],
+body[data-bs-theme="dark"] {
+    --bg-color: #0B0F19 !important;
+    --card-bg: #151D2A !important;
+    --text-main: #FFFFFF !important;
+    --text-muted: #CBD5E1 !important;
+    --border-color: #1F293D !important;
+    --glass-border: rgba(255, 255, 255, 0.1) !important;
+    --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+    --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.6);
+
+    background-color: #0B0F19 !important;
+    color: #FFFFFF !important;
+}
+
+
+/* 2. Global Dark Background Force */
+html[data-theme="dark"] body,
+html[data-bs-theme="dark"] body {
+    background-color: #0B0F19 !important;
+    color: #FFFFFF !important;
+}
+
+/* 3. High-Specificity Text Color Overrides for ALL Elements in Dark Mode */
+html[data-theme="dark"] h1, html[data-theme="dark"] h2, html[data-theme="dark"] h3, 
+html[data-theme="dark"] h4, html[data-theme="dark"] h5, html[data-theme="dark"] h6,
+html[data-theme="dark"] .h1, html[data-theme="dark"] .h2, html[data-theme="dark"] .h3, 
+html[data-theme="dark"] .h4, html[data-theme="dark"] .h5, html[data-theme="dark"] .h6,
+html[data-theme="dark"] p,
+html[data-theme="dark"] span:not(.badge),
+html[data-theme="dark"] div:not(.badge):not(.btn),
+html[data-theme="dark"] label,
+html[data-theme="dark"] li,
+html[data-theme="dark"] td,
+html[data-theme="dark"] th,
+html[data-theme="dark"] strong,
+html[data-theme="dark"] b,
+html[data-theme="dark"] blockquote,
+html[data-theme="dark"] .text-dark,
+html[data-theme="dark"] .text-black,
+html[data-theme="dark"] .text-body,
+html[data-theme="dark"] .text-secondary-emphasis,
+html[data-theme="dark"] .text-body-emphasis,
+html[data-theme="dark"] .dark-text-light,
+html[data-theme="dark"] .card-title,
+html[data-theme="dark"] .card-text,
+html[data-theme="dark"] .post-title,
+html[data-theme="dark"] .navbar-brand,
+html[data-theme="dark"] .modal-title,
+html[data-theme="dark"] .offcanvas-title,
+html[data-theme="dark"] .dark-toggle-icon,
+html[data-theme="dark"] .icon-circle,
+html[data-theme="dark"] .accordion-button,
+html[data-theme="dark"] .nav-link:not(.active) {
+    color: #FFFFFF !important;
+}
+
+/* 4. High-Contrast Muted & Secondary Text in Dark Mode */
+html[data-theme="dark"] .text-muted,
+html[data-theme="dark"] .text-secondary,
+html[data-theme="dark"] .text-black-50,
+html[data-theme="dark"] .text-body-secondary,
+html[data-theme="dark"] .dark-text-muted,
+html[data-theme="dark"] .small,
+html[data-theme="dark"] small,
+html[data-theme="dark"] time,
+html[data-theme="dark"] .opacity-75 {
+    color: #CBD5E1 !important;
+    opacity: 1 !important;
+}
+
+/* 5. Links in Dark Mode */
+html[data-theme="dark"] a:not(.btn):not(.badge):not(.nav-link) {
+    color: #38BDF8 !important;
+}
+html[data-theme="dark"] a:not(.btn):not(.badge):not(.nav-link):hover {
+    color: #7DD3FC !important;
+}
+
+/* 6. Active Links and Primary Accents in Dark Mode */
+html[data-theme="dark"] .nav-link.active,
+html[data-theme="dark"] .text-primary {
+    color: #38BDF8 !important;
+}
+
+/* 7. Card & Component Backgrounds in Dark Mode (Beats Bootstrap !important) */
+html[data-theme="dark"] .bg-white,
+html[data-theme="dark"] .bg-light,
+html[data-theme="dark"] .bg-body,
+html[data-theme="dark"] .bg-light-subtle,
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .glassmorphism,
+html[data-theme="dark"] .modal-content,
+html[data-theme="dark"] .dropdown-menu,
+html[data-theme="dark"] .list-group-item,
+html[data-theme="dark"] .accordion-item,
+html[data-theme="dark"] .offcanvas,
+html[data-theme="dark"] .popover,
+html[data-theme="dark"] .toast,
+html[data-theme="dark"] .icon-circle {
+    background-color: #151D2A !important;
+    background: #151D2A !important;
+    border-color: #1F293D !important;
+    color: #FFFFFF !important;
+}
+
+/* 8. Border Utility Overrides in Dark Mode */
+html[data-theme="dark"] .border,
+html[data-theme="dark"] .border-top,
+html[data-theme="dark"] .border-bottom,
+html[data-theme="dark"] .border-end,
+html[data-theme="dark"] .border-start {
+    border-color: #1F293D !important;
+}
+
+/* 9. Form Controls & Inputs in Dark Mode */
+html[data-theme="dark"] input.form-control,
+html[data-theme="dark"] textarea.form-control,
+html[data-theme="dark"] select.form-select,
+html[data-theme="dark"] .form-control,
+html[data-theme="dark"] .form-select,
+html[data-theme="dark"] .input-group,
+html[data-theme="dark"] .input-group-text {
+    background-color: #0B0F19 !important;
+    background: #0B0F19 !important;
+    border-color: #1F293D !important;
+    color: #FFFFFF !important;
+}
+
+html[data-theme="dark"] input.form-control::placeholder,
+html[data-theme="dark"] textarea.form-control::placeholder {
+    color: #64748B !important;
+    opacity: 1 !important;
+}
+
+html[data-theme="dark"] input.form-control:focus,
+html[data-theme="dark"] textarea.form-control:focus,
+html[data-theme="dark"] select.form-select:focus {
+    background-color: #0B0F19 !important;
+    border-color: #38BDF8 !important;
+    color: #FFFFFF !important;
+    box-shadow: 0 0 0 0.25rem rgba(56, 189, 248, 0.25) !important;
+}
+
+/* 10. Navbar in Dark Mode */
+html[data-theme="dark"] .navbar,
+html[data-theme="dark"] header {
+    background-color: rgba(11, 15, 25, 0.95) !important;
+    border-bottom: 1px solid #1F293D !important;
+}
+
+/* 11. Dropdown Menus in Dark Mode */
+html[data-theme="dark"] .dropdown-menu {
+    background-color: #151D2A !important;
+    border: 1px solid #1F293D !important;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.6) !important;
+}
+html[data-theme="dark"] .dropdown-item {
+    color: #FFFFFF !important;
+}
+html[data-theme="dark"] .dropdown-item:hover,
+html[data-theme="dark"] .dropdown-item:focus {
+    background-color: #2563EB !important;
+    color: #FFFFFF !important;
+}
+
+/* 12. Footer in Dark Mode */
+html[data-theme="dark"] footer,
+html[data-theme="dark"] .footer-section {
+    background-color: #030712 !important;
+    border-top: 1px solid #1F293D !important;
+    color: #CBD5E1 !important;
+}
+
+/* 13. Tables in Dark Mode */
+html[data-theme="dark"] .table {
+    color: #FFFFFF !important;
+    border-color: #1F293D !important;
+}
+html[data-theme="dark"] .table th,
+html[data-theme="dark"] .table td {
+    color: #FFFFFF !important;
+    background-color: #151D2A !important;
+    border-color: #1F293D !important;
+}
+html[data-theme="dark"] .table-striped > tbody > tr:nth-of-type(odd) > * {
+    background-color: #0B0F19 !important;
+    color: #FFFFFF !important;
+}
+
+/* 14. Code Snippets & Blockquotes in Dark Mode */
+html[data-theme="dark"] blockquote {
+    background-color: #0B0F19 !important;
+    border-left-color: #38BDF8 !important;
+    color: #FFFFFF !important;
+}
+html[data-theme="dark"] pre {
+    background-color: #030712 !important;
+    border: 1px solid #1F293D !important;
+    color: #38BDF8 !important;
+}
+html[data-theme="dark"] code {
+    background-color: #151D2A !important;
+    color: #F472B6 !important;
+}
+
+/* Glassmorphism Cards */
+.glassmorphism {
+    background: var(--card-bg);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid var(--glass-border);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.glassmorphism:hover {
+    box-shadow: var(--shadow-lg);
+}
+
+/* Hero Gradient Background */
+.gradient-bg {
+    background: linear-gradient(135deg, #1E40AF 0%, #2563EB 50%, #0F172A 100%);
+}
+
+.hero-section {
+    position: relative;
+    padding: 5rem 0;
+    overflow: hidden;
+}
+
+.hero-shape-1 {
+    position: absolute;
+    top: -10%;
+    right: -5%;
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    background: rgba(37, 99, 235, 0.25);
+    filter: blur(80px);
+}
+
+.hero-shape-2 {
+    position: absolute;
+    bottom: -10%;
+    left: -5%;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    background: rgba(245, 158, 11, 0.2);
+    filter: blur(80px);
+}
+
+/* Blog Cards Styling */
+.blog-card {
+    transition: all 0.3s ease;
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.blog-card:hover {
+    transform: translateY(-6px);
+}
+
+.blog-card-img-wrapper {
+    position: relative;
+    overflow: hidden;
+    height: 220px;
+}
+
+.blog-card-img-wrapper img {
+    transition: transform 0.5s ease;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.blog-card:hover .blog-card-img-wrapper img {
+    transform: scale(1.08);
+}
+
+.category-badge {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    z-index: 2;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Reading Progress Bar */
+#reading-progress-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #2563EB, #F59E0B);
+    width: 0%;
+    z-index: 2000;
+    transition: width 0.1s linear;
+}
+
+/* Page Loader */
+#page-loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--bg-color);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.4s ease, visibility 0.4s ease;
+}
+
+.loader-spinner {
+    width: 48px;
+    height: 48px;
+    border: 4px solid rgba(37, 99, 235, 0.2);
+    border-top: 4px solid var(--primary-color);
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Hover Effects & Buttons */
+.hover-primary:hover {
+    color: var(--primary-color) !important;
+}
+
+.social-icon {
+    width: 36px;
+    height: 36px;
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    background-color: var(--primary-color) !important;
+    transform: translateY(-3px);
+}
+
+/* Table of Contents Styling */
+.toc-box {
+    background: rgba(37, 99, 235, 0.04);
+    border-left: 4px solid var(--primary-color);
+}
+
+.toc-box ul {
+    list-style: none;
+    padding-left: 1rem;
+}
+
+.toc-box a {
+    color: var(--text-main);
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+}
+
+.toc-box a:hover {
+    color: var(--primary-color);
+}
+
+/* Single Blog Content Styling */
+.single-blog-content h2, .single-blog-content h3 {
+    scroll-margin-top: 90px;
+    margin-top: 1.8rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.single-blog-content p {
+    line-height: 1.8;
+    font-size: 1.05rem;
+    margin-bottom: 1.25rem;
+}
+
+.single-blog-content pre {
+    background: #0F172A;
+    color: #F8FAFC;
+    padding: 1.25rem;
+    border-radius: 0.75rem;
+    overflow-x: auto;
+    font-family: SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.9rem;
+}
+
+/* Dropdown Menu Animations */
+.dropdown-menu-animated {
+    animation: fadeIn 0.2s ease forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+html,
+body {
+    overflow-x: hidden;
+}

@@ -1,0 +1,88 @@
+/* ========================================================
+   BlogSphere CMS - Admin Panel Styles
+   ======================================================== */
+
+.admin-sidebar {
+    min-height: 100vh;
+    background-color: #0F172A;
+    color: #94A3B8;
+    width: 260px;
+    transition: all 0.3s ease;
+}
+
+.admin-sidebar .nav-link {
+    color: #94A3B8;
+    padding: 0.75rem 1.25rem;
+    font-round: 0.95rem;
+    border-radius: 0.5rem;
+    margin-bottom: 0.25rem;
+    transition: all 0.2s ease;
+}
+
+.admin-sidebar .nav-link:hover, .admin-sidebar .nav-link.active {
+    color: #FFFFFF;
+    background-color: #2563EB;
+}
+
+.admin-content {
+    flex: 1;
+    background-color: #F8FAFC;
+    min-height: 100vh;
+}
+
+.stat-card {
+    border-radius: 1rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.stat-icon {
+    width: 54px;
+    height: 54px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(37, 99, 235, 0.04);
+}
+
+/* Admin Dark Mode Support */
+[data-theme="dark"] .admin-content {
+    background-color: #0F172A !important;
+    color: #FFFFFF !important;
+}
+
+[data-theme="dark"] .admin-content h1,
+[data-theme="dark"] .admin-content h2,
+[data-theme="dark"] .admin-content h3,
+[data-theme="dark"] .admin-content h4,
+[data-theme="dark"] .admin-content h5,
+[data-theme="dark"] .admin-content h6,
+[data-theme="dark"] .admin-content p,
+[data-theme="dark"] .admin-content span,
+[data-theme="dark"] .admin-content th,
+[data-theme="dark"] .admin-content td,
+[data-theme="dark"] .admin-content label {
+    color: #FFFFFF !important;
+}
+
+[data-theme="dark"] .admin-content .text-muted,
+[data-theme="dark"] .admin-content .text-secondary {
+    color: #CBD5E1 !important;
+}
+
+[data-theme="dark"] .admin-content .card,
+[data-theme="dark"] .admin-content .bg-white,
+[data-theme="dark"] .admin-content .stat-card {
+    background-color: #1E293B !important;
+    border-color: #334155 !important;
+    color: #FFFFFF !important;
+}

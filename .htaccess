@@ -1,0 +1,24 @@
+# BlogSphere CMS - Apache .htaccess Rewrite Rules
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /blog/
+
+    # Security: Disable Directory Browsing
+    Options -Indexes
+
+    # SEO Friendly Blog Slug Rewrite (e.g., /blog/mastering-php-83)
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^post/([a-zA-Z0-9-]+)/?$ blog.php?slug=$1 [L,QSA]
+
+    # SEO Category Slug Rewrite (e.g., /category/php)
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^category/([a-zA-Z0-9-]+)/?$ category.php?slug=$1 [L,QSA]
+
+    # SEO Author Rewrite
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^author/([0-9]+)/?$ author.php?id=$1 [L,QSA]
+</IfModule>
